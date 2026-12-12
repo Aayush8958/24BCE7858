@@ -1,0 +1,136 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: white;
+}
+.main-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.signup-form {
+    width: 650px;
+    background-color: white;
+    border: 10px solid ;
+    border-radius: 6px;
+}
+
+.form-header {
+    background-color: #eff0f1;
+    border-bottom: 1px solid ;
+    padding: 18px 0;
+    text-align: center;
+}
+
+.form-header h1 {
+    font-size: 24px;
+    color: green;
+}
+
+.form-body {
+    padding: 20px 35px;
+}
+
+.row {
+    display: flex;
+    gap: 20px;
+}
+
+.row .form-group {
+    flex: 1;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group > label {
+    display: block;
+    color: #1bba93;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    padding: 8px 10px;
+    font-size: 14px;
+    color: #333333;
+    border: 1px solid #d6d6d6;
+    border-radius: 4px;
+    background-color: #ffffff;
+}
+
+input::placeholder {
+    color: #cccccc;
+}
+
+.inline-options {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 34px;
+    font-size: 14px;
+    color: #444444;
+}
+
+.inline-options label {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+
+.range-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 34px;
+}
+
+.range-box input[type="range"] {
+    flex: 1;
+}
+
+#val {
+    background-color: green;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+input[type="file"] {
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.form-footer {
+    background-color: white;
+    border-top: 1px solid ;
+    padding: 12px 35px;
+    text-align: right;
+}
+
+button {
+    background-color: #1bba93;
+    color: green;
+    font-size: 15px;
+    padding: 9px 24px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
